@@ -1,0 +1,46 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  position: top;
+  top: 0;
+  background: #222;
+}
+
+nav a, header, footer {
+  color: #fff;
+}
+
+header {
+  background: #0d6efd;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.card, th, td {
+  border: 1px solid #000;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+form {
+  display: grid;
+}
+
+footer {
+  background: #222;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

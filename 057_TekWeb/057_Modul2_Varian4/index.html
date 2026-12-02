@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis</title>
+    <style>
+        .hide {
+            display: none;
+        }
+
+        #opsi label {
+            display: block;
+        }
+
+        #err {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="kuis">
+        <p>Waktu: <span id="wkt">60</span></p>
+        <h3 id="tanya"></h3>
+        <div id="opsi"></div>
+        <p id="err"></p>
+        <button id="next">Berikutnya</button>
+    </div>
+
+    <div id="hasil" class="hide">
+        <h2 id="skor"></h2>
+        <button id="ulang">Ulangi</button>
+    </div>
+
+    <footer>NRP: 057 | Nama: Mazda Maulana</footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
